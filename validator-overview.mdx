@@ -1,223 +1,40 @@
 ---
-title: "Validator Overview"
-description: "Comprehensive overview of validator.com architecture and performance"
+title: "Validator overview"
+description: "validator.com's addresses, fees and public performance records"
 ---
 
-## Validator Architecture
+Use this page to confirm you are delegating to the right validator and to check how it performs.
 
-validator.com operates a robust, enterprise-grade Solana validator infrastructure designed for maximum reliability and performance.
+## Key facts
 
-### Infrastructure Components
+| Item | Value |
+| --- | --- |
+| Vote account (delegate to this) | `Va1idkzkB6LEmVFmxWbWU8Ao9qehC62Tjmf68L3uYKj` |
+| Validator identity (do not delegate to this) | `Va1idLRtYEtVFJFsvz8vtt1uCJgea4Q1zi2Rh3eraJh` |
+| Name in wallets | validator.com |
+| Commission on staking rewards | 5% |
+| Commission on Jito MEV rewards | 8% |
+| Network | Solana mainnet |
+| Running since | 2022 |
 
-<Columns cols={2}>
-  <Card title="Hardware Specifications" icon="microchip">
-    **CPU**: Intel Xeon Gold processors
+Both addresses begin with `Va1id`, so compare the whole address and not only the first few characters.
 
-    <br />
+## Performance
 
-    **RAM**: 128GB DDR4 ECC
+Stake, yield and uptime change every epoch, so we link to live sources instead of quoting figures here.
 
-    <br />
+- [Stakewiz](https://stakewiz.com/validator/Va1idkzkB6LEmVFmxWbWU8Ao9qehC62Tjmf68L3uYKj): yield, uptime, skip rate and commission
+- [Solana Explorer](https://explorer.solana.com/address/Va1idkzkB6LEmVFmxWbWU8Ao9qehC62Tjmf68L3uYKj): the vote account on-chain
 
-    **Storage**: NVMe SSD with RAID 10
+You can also ask the network directly. This reads public data and needs no wallet:
 
-    <br />
+```bash
+curl -s https://api.mainnet-beta.solana.com -H 'content-type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"getVoteAccounts","params":[{"votePubkey":"Va1idkzkB6LEmVFmxWbWU8Ao9qehC62Tjmf68L3uYKj"}]}'
+```
 
-    **Network**: 10Gbps redundant connections
-  </Card>
-  <Card title="Geographic Distribution" icon="globe">
-    **Primary**: US East Coast
+The validator should appear under `current`. If it appears under `delinquent`, it is not voting and stake with it is not earning.
 
-    <br />
+## Custody
 
-    **Secondary**: US West Coast
-
-    <br />
-
-    **Backup**: European data center
-
-    <br />
-
-    **CDN**: Global edge locations
-  </Card>
-</Columns>
-
-### Security Features
-
-Our validator implements multiple layers of security to protect your staked assets:
-
-<AccordionGroup>
-  <Accordion title="Hardware Security Modules (HSM)" icon="shield-check">
-    Private keys are stored in FIPS 140-2 Level 3 certified hardware security modules, ensuring maximum protection against unauthorized access.
-  </Accordion>
-  <Accordion title="Encrypted Communications" icon="lock">
-    All network communications use TLS 1.3 encryption with perfect forward secrecy to prevent eavesdropping and man-in-the-middle attacks.
-  </Accordion>
-  <Accordion title="Air-Gapped Operations" icon="eye-slash">
-    Critical operations are performed on air-gapped systems to prevent remote attacks and unauthorized access.
-  </Accordion>
-  <Accordion title="Multi-Factor Authentication" icon="user-shield">
-    All administrative access requires multi-factor authentication with hardware security keys.
-  </Accordion>
-</AccordionGroup>
-
-## Performance Metrics
-
-### Uptime Statistics
-
-<CardGroup cols={2}>
-  <Card title="Current Uptime" icon="clock">
-    **99.97%**
-
-    <br />
-
-    <small>Last 30 days</small>
-  </Card>
-  <Card title="Block Production" icon="cube">
-    **99.8%**
-
-    <br />
-
-    <small>Vote participation</small>
-  </Card>
-  <Card title="Commission Rate" icon="percent">
-    **5%**
-
-    <br />
-
-    <small>Competitive fees</small>
-  </Card>
-  <Card title="Active Stake" icon="coins">
-    **2.5M SOL**
-
-    <br />
-
-    <small>Total delegated</small>
-  </Card>
-</CardGroup>
-
-### Network Performance
-
-Our validator consistently maintains excellent performance across all key metrics:
-
-- **Vote Latency**: \< 100ms average
-- **Skip Rate**: \< 0.1%
-- **Delinquency**: 0 incidents in last 6 months
-- **Network Participation**: 100% epoch participation
-
-## Validator Identity
-
-<Info>
-  **Validator Identity**: `ValidatorCom1234567890abcdef`
-
-  <br />
-
-  **Vote Account**: `VoteAccount1234567890abcdef`
-
-  <br />
-
-  **Commission**: 5%
-
-  <br />
-
-  **Minimum Stake**: 0.1 SOL
-</Info>
-
-## Staking Rewards
-
-### Expected Returns
-
-Based on current network conditions and our performance metrics:
-
-- **Annual Percentage Yield (APY)**: ~7-8%
-- **Reward Frequency**: Every epoch (~2 days)
-- **Compound Staking**: Automatic reinvestment available
-- **Fee Structure**: 5% commission on rewards
-
-### Historical Performance
-
-<AccordionGroup>
-  <Accordion title="30-Day Performance" icon="chart-line">
-    Average APY: 7.2%
-
-    <br />
-
-    Total rewards distributed: 1,250 SOL
-
-    <br />
-
-    Uptime: 99.97%
-  </Accordion>
-  <Accordion title="90-Day Performance" icon="chart-line">
-    Average APY: 7.5%
-
-    <br />
-
-    Total rewards distributed: 3,750 SOL
-
-    <br />
-
-    Uptime: 99.95%
-  </Accordion>
-  <Accordion title="1-Year Performance" icon="chart-line">
-    Average APY: 7.8%
-
-    <br />
-
-    Total rewards distributed: 15,000 SOL
-
-    <br />
-
-    Uptime: 99.92%
-  </Accordion>
-</AccordionGroup>
-
-## Monitoring & Alerts
-
-### Real-Time Monitoring
-
-Our validator is monitored 24/7 with comprehensive alerting:
-
-- **Uptime Monitoring**: Ping checks every 30 seconds
-- **Performance Metrics**: Block production tracking
-- **Resource Monitoring**: CPU, memory, and disk usage
-- **Network Monitoring**: Latency and connectivity checks
-
-### Alert System
-
-<Warning>
-  We maintain multiple alert channels to ensure rapid response to any issues: - **PagerDuty**: Critical alerts for immediate response - **Slack**: Team notifications for operational updates - **Email**: Detailed reports and status updates - **Discord**: Community notifications for major events
-</Warning>
-
-## Compliance & Audits
-
-### Security Audits
-
-validator.com undergoes regular security audits:
-
-- **Quarterly Security Reviews**: External security firm assessments
-- **Penetration Testing**: Annual penetration testing
-- **Code Audits**: Regular code review and vulnerability scanning
-- **Compliance**: SOC 2 Type II certified infrastructure
-
-### Transparency
-
-We maintain complete transparency in our operations:
-
-- **Public Metrics**: All performance data publicly available
-- **Open Source**: Monitoring tools and configurations open source
-- **Regular Updates**: Monthly transparency reports
-- **Community Governance**: Community input on major decisions
-
-## Getting Started
-
-Ready to stake with Validator.com?
-
-<CardGroup cols={2}>
-  <Card title="Delegate Tokens" icon="hand-holding-dollar" href="/staking/delegate-tokens">
-    Learn how to delegate your SOL tokens to our validator.
-  </Card>
-  <Card title="Monitor Performance" icon="chart-bar" href="/monitoring/dashboard">
-    Track your staking rewards and validator performance.
-  </Card>
-</CardGroup>
+Your wallet stays in control of your stake account. validator.com cannot move, spend or freeze your SOL. We never hold your private keys and never need your recovery phrase.

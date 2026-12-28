@@ -1,214 +1,39 @@
 ---
-title: "Staking Introduction"
-description: "Complete guide to staking with validator.com"
+title: "Staking introduction"
+description: "What staking SOL means, what it costs and what can go wrong"
 ---
 
-## What is Staking?
+Staking means delegating SOL to a validator. The validator votes on which blocks are valid, your stake adds weight to its votes, and the network pays rewards for that work.
 
-Staking is the process of delegating your SOL tokens to a validator to help secure the Solana network and earn rewards in return. When you stake with Validator.com, you're contributing to network security while earning passive income.
+## How it works
 
-### How Staking Works
+1. Your wallet creates a stake account that you control.
+2. You delegate that account to a validator's vote account.
+3. The stake becomes active when the next epoch starts.
+4. Rewards are added to the stake account each epoch, after the validator's commission.
 
-<AccordionGroup>
-  <Accordion title="Network Security" icon="shield-check">
-    By staking your SOL tokens, you're helping to secure the Solana blockchain. Validators use staked tokens to participate in consensus and validate transactions.
-  </Accordion>
-  <Accordion title="Reward Generation" icon="coins">
-    Stakers earn rewards from network inflation and transaction fees. These rewards are distributed proportionally based on your stake amount and validator performance.
-  </Accordion>
-  <Accordion title="Epoch System" icon="clock">
-    Solana operates on epochs (approximately 2 days). Rewards are calculated and distributed at the end of each epoch based on validator performance.
-  </Accordion>
-</AccordionGroup>
+An epoch is 432,000 slots. In December 2026 that takes about 26 hours.
 
-## Why Stake with validator.com?
+## Native and liquid staking
 
-### Competitive Advantages
+validator.com offers native staking: you hold a stake account, and no third-party program holds your SOL. Liquid staking gives you a token in exchange for SOL held in a pool. It is easier to trade, and it adds the risks of that pool's program.
 
-<Columns cols={2}>
-  <Card title="High Performance" icon="gauge">
-    **99.97% Uptime**
+## What it costs
 
-    <br />
+| Cost | Amount |
+| --- | --- |
+| Commission on staking rewards | 5% |
+| Commission on Jito MEV rewards | 8% |
+| Charge on the SOL you stake | None |
+| Network transaction fee | A tiny fraction of a SOL |
+| Rent reserve in each stake account | About 0.001 SOL, returned when you close the account |
 
-    **Low Commission** (5%)
+## Risks
 
-    <br />
+- **Price.** SOL can lose value while it is staked.
+- **Rewards vary.** They depend on network inflation, total stake and validator performance. They are not guaranteed.
+- **Downtime.** If a validator stops voting, stake with it earns nothing until it recovers or you move. Our [idle stake checker](https://www.validator.com/idle-stake) shows whether yours is affected.
+- **Waiting time.** Unstaked SOL is not available until the current epoch ends.
+- **Rule changes.** Solana does not currently slash delegated stake automatically. Governance could change that.
 
-    **Fast Block Production**
-
-    <br />
-
-    **Reliable Infrastructure**
-  </Card>
-  <Card title="Security First" icon="shield-check">
-    **Hardware Security Modules**
-
-    <br />
-
-    **Encrypted Communications**
-
-    <br />
-
-    **Regular Security Audits**
-
-    <br />
-
-    **Air-Gapped Operations**
-  </Card>
-</Columns>
-
-### Transparent Operations
-
-- **Public Metrics**: All performance data is publicly available
-- **Regular Updates**: Monthly transparency reports
-- **Community Governance**: Community input on major decisions
-- **Open Source**: Monitoring tools and configurations
-
-## Staking Process Overview
-
-### Step-by-Step Process
-
-1. **Choose Your Wallet**: Select a compatible Solana wallet
-2. **Fund Your Wallet**: Ensure you have SOL tokens to stake
-3. **Select Validator**: Choose validator.com as your validator
-4. **Delegate Tokens**: Transfer your SOL to our validator
-5. **Monitor Rewards**: Track your staking performance
-
-### Minimum Requirements
-
-<Info>
-  **Minimum Stake**: 0.1 SOL
-
-  <br />
-
-  **Recommended Stake**: 1+ SOL for optimal rewards
-
-  <br />
-
-  **Maximum Stake**: No limit
-
-  <br />
-
-  **Staking Duration**: No minimum lock period
-</Info>
-
-## Understanding Rewards
-
-### Reward Calculation
-
-Staking rewards are calculated using the following formula:
-
-```
-Reward = (Your Stake / Total Validator Stake) × Validator Rewards × (1 - Commission)
-```
-
-### Factors Affecting Rewards
-
-<AccordionGroup>
-  <Accordion title="Network Inflation" icon="chart-line">
-    Solana's current inflation rate is approximately 6.5% annually. This creates the base reward pool for all validators.
-  </Accordion>
-  <Accordion title="Validator Performance" icon="gauge">
-    Our validator's uptime, block production rate, and network participation directly impact reward distribution.
-  </Accordion>
-  <Accordion title="Commission Rate" icon="percent">
-    We charge a 5% commission on rewards, which is competitive in the market and covers operational costs.
-  </Accordion>
-  <Accordion title="Stake Weight" icon="scale">
-    Your rewards are proportional to your stake relative to our total validator stake.
-  </Accordion>
-</AccordionGroup>
-
-### Expected Returns
-
-Based on current network conditions:
-
-- **Annual Percentage Yield (APY)**: 7-8%
-- **Daily Rewards**: ~0.02% of staked amount
-- **Epoch Rewards**: ~0.04% of staked amount
-- **Compound Effect**: Rewards can be automatically restaked
-
-## Risk Considerations
-
-### Understanding Risks
-
-<Warning>
-  **Important Risk Information:** - **Slashing Risk**: Minimal on Solana (rare penalty for malicious behavior) - **Validator Downtime**: Temporary loss of rewards during downtime - **Network Risk**: General blockchain and cryptocurrency risks - **Commission Changes**: Validator may adjust commission rates with notice
-</Warning>
-
-### Risk Mitigation
-
-Our validator implements several risk mitigation strategies:
-
-- **Redundant Infrastructure**: Multiple backup systems
-- **24/7 Monitoring**: Continuous system monitoring
-- **Professional Operations**: Experienced team managing infrastructure
-- **Insurance Coverage**: Comprehensive insurance for operational risks
-
-## Staking Strategies
-
-### Basic Staking
-
-Simple delegation of SOL tokens to earn rewards:
-
-- **Suitable for**: Beginners and passive investors
-- **Effort Required**: Minimal
-- **Expected APY**: 7-8%
-- **Risk Level**: Low
-
-### Compound Staking
-
-Automatically reinvesting rewards to maximize returns:
-
-- **Suitable for**: Long-term investors
-- **Effort Required**: Low (automated)
-- **Expected APY**: 7.5-8.5%
-- **Risk Level**: Low
-
-### Advanced Strategies
-
-For experienced users seeking optimization:
-
-- **Multiple Validators**: Diversify across several validators
-- **Timing Optimization**: Stake during high-reward periods
-- **Liquidity Management**: Balance staked vs. liquid tokens
-
-## Getting Started
-
-Ready to start staking? Follow our comprehensive guides:
-
-<CardGroup cols={2}>
-  <Card title="Delegate Tokens" icon="hand-holding-dollar" href="/staking/delegate-tokens">
-    Step-by-step guide to delegating your SOL tokens.
-  </Card>
-  <Card title="Understanding Rewards" icon="coins" href="/staking/rewards">
-    Detailed explanation of reward calculation and distribution.
-  </Card>
-  <Card title="Monitor Performance" icon="chart-bar" href="/monitoring/dashboard">
-    Track your staking rewards and validator performance.
-  </Card>
-  <Card title="Troubleshooting" icon="wrench" href="/troubleshooting/common-issues">
-    Common issues and solutions for staking operations.
-  </Card>
-</CardGroup>
-
-## Support and Resources
-
-### Getting Help
-
-<CardGroup cols={2}>
-  <Card title="Discord Community" icon="discord" href="https://discord.gg/validator">
-    Join our active Discord community for support and updates.
-  </Card>
-  <Card title="Email Support" icon="envelope" href="mailto:support@validator.com">
-    Contact our support team directly for assistance.
-  </Card>
-</CardGroup>
-
-### Educational Resources
-
-- **Solana Documentation**: [docs.solana.com](https://docs.solana.com)
-- **Staking Guide**: [solana.com/staking](https://solana.com/staking)
-- **Validator List**: [validators.app](https://validators.app)
-- **Network Status**: [status.solana.com](https://status.solana.com)
+Ready? Go to the [quickstart](/quickstart).
