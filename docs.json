@@ -69,6 +69,10 @@
   "navbar": {
     "links": [
       {
+        "label": "validator.com",
+        "href": "https://www.validator.com"
+      },
+      {
         "label": "Support",
         "href": "mailto:support@validator.com"
       },
@@ -79,7 +83,7 @@
     ],
     "primary": {
       "type": "button",
-      "label": "Stake Now",
+      "label": "Stake SOL",
       "href": "https://www.validator.com"
     }
   },
